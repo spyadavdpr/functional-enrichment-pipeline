@@ -1,0 +1,6 @@
+results/
+*.png
+*.pdf
+*.tsv
+*.csv
+__pycache__/
