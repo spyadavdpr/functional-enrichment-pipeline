@@ -27,7 +27,7 @@ This pipeline is designed to be simple, modular, and suitable for research and p
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/functional-enrichment-pipeline.git
+git clone https://github.com/spyadavdpr/functional-enrichment-pipeline.git
 cd functional-enrichment-pipeline
 pip install -r requirements.txt
 ```
